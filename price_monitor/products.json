@@ -1,0 +1,41 @@
+[
+  {
+    "id": "colorwow-color-security-shampoo-250ml",
+    "name": "Color Wow Color Security Shampoo 250ml",
+    "search_names": [
+      "Color Wow Color Security Shampoo 250ml",
+      "Color Wow Color Security Shampoo"
+    ],
+    "size": "250 ml",
+    "variant": null,
+    "page_urls": {},
+    "anchors": {
+      "Douglas": 29.99
+    },
+    "must_contain": [
+      "color wow",
+      "color security"
+    ]
+  },
+  {
+    "id": "estee-lauder-double-wear-30ml-1w2-sand",
+    "name": "Estée Lauder Double Wear Stay-in-Place Makeup SPF 10, 30 ml, 1W2 Sand",
+    "search_names": [
+      "Estée Lauder Double Wear Stay-in-Place Makeup SPF 10 30ml",
+      "Estée Lauder Double Wear Stay-in-Place Makeup"
+    ],
+    "size": "30 ml",
+    "variant": "1W2 Sand",
+    "page_urls": {
+      "Douglas": "https://www.douglas.nl/nl/p/5011994044",
+      "Notino": null
+    },
+    "anchors": {
+      "Douglas": 41.99,
+      "Notino": 43.9
+    },
+    "must_contain": [
+      "double wear"
+    ]
+  }
+]

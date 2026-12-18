@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets: never commit API keys (pattern matches .env at any depth)
+.env
+.env.*
+!.env.example
+
+# Local data and run output
+*.db
+*.sqlite
+price_monitor/output/
+**/output/
+raw_serper_log*.jsonl
+.ipynb_checkpoints/
